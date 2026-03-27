@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition</title>
+    <style>
+        .box{
+            height: 100px;
+            width: 100px;
+            border: 2px solid blueviolet;
+            background-color: lavender;
+
+            /* property name | duration | easing function | delay */
+            transition: width 5s linear 1s, background-color 3s ease-in 1s;
+            transition: transform 3s;
+        }
+        .box:hover{
+            /* width: 300px; */
+            background-color: plum;
+            transform: rotate(45deg) scale(1.5) translateX(150px);
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li>Transform: css style, change in shape</li>
+        <li>Translate: Transform style er property, x or y or both axis borabor move kore</li>
+        <li>Transition: koto tuku time ney shape or color change e</li>
+
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </ul>
+</body>
+</html>
